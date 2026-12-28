@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С праздником, папа!</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: Georgia, serif;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    overflow: hidden;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px rgba(255,215,0,0.6);
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  @keyframes glow {
+    from { text-shadow: 0 0 10px rgba(255,215,0,0.4); }
+    to   { text-shadow: 0 0 30px rgba(255,215,0,0.9); }
+  }
+  p {
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+  }
+  p:nth-of-type(1) { animation-delay: 0.5s; }
+  p:nth-of-type(2) { animation-delay: 1.5s; }
+  p:nth-of-type(3) { animation-delay: 2.5s; }
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+  .heart {
+    font-size: 3rem;
+    margin-top: 20px;
+    animation: pulse 1.2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+  }
+  .btn {
+    margin-top: 30px;
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    background: gold;
+    color: #222;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+  }
+  .btn:hover { transform: scale(1.08); }
+  #secret {
+    display: none;
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color: gold;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <h1>С праздником, папа! 🎉</h1>
+  <p>Спасибо за всё, что ты для меня делаешь.</p>
+  <p>Ты — лучший отец на свете. Желаю здоровья, счастья и чтобы мечты сбывались!</p>
+  <p>Люблю тебя ❤️</p>
+  <div class="heart">❤️</div>
+  <button class="btn" onclick="document.getElementById('secret').style.display='block'; this.style.display='none';">Нажми меня 🎁</button>
+  <div id="secret">Ты самый крутой папа на свете! 🏆</div>
+</body>
+</html>
